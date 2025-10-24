@@ -1,0 +1,1 @@
+This is output text file, asked to create in assignment 1.
